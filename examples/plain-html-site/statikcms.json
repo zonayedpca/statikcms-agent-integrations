@@ -7,7 +7,7 @@
     { "id": "about", "owner": "home", "label": "About" }
   ],
   "fields": [
-    { "id": "brand-name", "type": "text", "label": "Café name", "owner": "home" },
+    { "id": "brand-name", "type": "link", "label": "Café name", "owner": "home" },
     { "id": "hero-title", "type": "text", "label": "Headline", "owner": "hero" },
     { "id": "hero-text", "type": "text", "label": "Intro", "owner": "hero" },
     { "id": "hero-image", "type": "image", "label": "Hero image", "owner": "hero" },
