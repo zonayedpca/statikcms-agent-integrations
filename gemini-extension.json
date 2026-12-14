@@ -1,0 +1,11 @@
+{
+  "name": "statikcms",
+  "version": "1.0.0",
+  "description": "StatikCMS, the CMS for AI-built websites: inspect and edit your website's drafts and make previews. A person confirms every publish.",
+  "mcpServers": {
+    "statikcms": {
+      "httpUrl": "https://mcp.statikcms.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

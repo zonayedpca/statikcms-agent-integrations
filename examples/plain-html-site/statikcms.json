@@ -1,0 +1,27 @@
+{
+  "statikcms": 1,
+  "pages": [{ "id": "home", "file": "index.html", "label": "Home" }],
+  "groups": [
+    { "id": "hero", "owner": "home", "label": "Hero" },
+    { "id": "menu-section", "owner": "home", "label": "Menu" },
+    { "id": "about", "owner": "home", "label": "About" }
+  ],
+  "fields": [
+    { "id": "brand-name", "type": "text", "label": "Café name", "owner": "home" },
+    { "id": "hero-title", "type": "text", "label": "Headline", "owner": "hero" },
+    { "id": "hero-text", "type": "text", "label": "Intro", "owner": "hero" },
+    { "id": "hero-image", "type": "image", "label": "Hero image", "owner": "hero" },
+    { "id": "hero-link", "type": "link", "label": "Menu button", "owner": "hero" },
+    { "id": "menu-title", "type": "text", "label": "Menu title", "owner": "menu-section" },
+    { "id": "about-title", "type": "text", "label": "About title", "owner": "about" },
+    { "id": "about-text", "type": "text", "label": "About text", "owner": "about" },
+    { "id": "footer-text", "type": "text", "label": "Opening hours", "owner": "home" }
+  ],
+  "collections": [{
+    "id": "menu-items", "label": "Menu items", "owner": "menu-section",
+    "fields": [
+      { "id": "name", "type": "text", "label": "Drink" },
+      { "id": "price", "type": "text", "label": "Price" }
+    ]
+  }]
+}
