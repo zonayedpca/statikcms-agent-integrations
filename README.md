@@ -14,7 +14,7 @@ MCP server (remote, Streamable HTTP, OAuth sign-in):
 https://mcp.statikcms.com/mcp
 ```
 
-1. **Add the address** to your AI app: [Claude](clients/claude.md) · [Claude Code](clients/claude-code.md) · [ChatGPT](clients/chatgpt.md) · [Cursor](clients/cursor.md) · [VS Code](clients/vscode.md) · [Gemini CLI](clients/gemini-cli.md) · [Codex](clients/codex.md)
+1. **Add the address** to your AI app: [Claude](clients/claude.md) · [Claude Code](clients/claude-code.md) · [ChatGPT](clients/chatgpt.md) · [Cursor](clients/cursor.md) · [VS Code](clients/vscode.md) · [Gemini CLI](clients/gemini-cli.md) · [Codex](clients/codex.md) · [Kiro](clients/kiro.md) ([one-click install](https://kiro.dev/launch/mcp/add?name=statikcms&config=%7B%22url%22%3A%20%22https%3A//mcp.statikcms.com/mcp%22%2C%20%22disabled%22%3A%20false%2C%20%22autoApprove%22%3A%20%5B%5D%7D))
 2. **Sign in** with your StatikCMS account (GitHub or Google; a new account is created the first time) and choose one team.
 3. **Choose permissions:** read is always included; edit drafts, request a publish and create projects (team Owners and Admins) are chosen separately.
 4. **Work:** it reads your content and build instructions, submits a website or new design, and prepares a preview.
